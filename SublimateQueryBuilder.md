@@ -1,0 +1,141 @@
+# SublimateQueryBuilder
+
+``` swift
+public struct SublimateQueryBuilder<Model: FluentKit.Model>
+```
+
+## Properties
+
+### `kernel`
+
+``` swift
+let kernel: QueryBuilder<Model>
+```
+
+## Methods
+
+### `join(_:on:method:)`
+
+``` swift
+@discardableResult @inlinable func join<Foreign, Local, Value>(_ foreign: Foreign.Type, on filter: JoinFilter<Foreign, Local, Value>, method: DatabaseQuery.Join.Method = .inner) -> Self where Foreign: Schema, Local: Schema
+```
+
+### `group(_:_:)`
+
+``` swift
+@discardableResult @inlinable func group(_ relation: DatabaseQuery.Filter.Relation = .and, _ closure: (QueryBuilder<Model>) throws -> ()) rethrows -> Self
+```
+
+### `filter(_:)`
+
+``` swift
+@discardableResult @inlinable func filter(_ filter: ModelValueFilter<Model>) -> Self
+```
+
+### `filter(_:_:)`
+
+``` swift
+@discardableResult @inlinable func filter<Joined>(_ schema: Joined.Type, _ filter: FluentKit.ModelValueFilter<Joined>) -> Self where Joined: FluentKit.Schema
+```
+
+### `all()`
+
+``` swift
+@inlinable func all() throws -> [Model]
+```
+
+### `first()`
+
+``` swift
+@inlinable func first() throws -> Model?
+```
+
+### `first(or:file:line:)`
+
+``` swift
+func first(or _: CO₂.QueryOptions, file: String = #file, line: UInt = #line) throws -> Model
+```
+
+### `first(or:with:file:line:)`
+
+``` swift
+func first<With: FluentKit.Model>(or _: CO₂.QueryOptions, with other: With.Type, file: String = #file, line: UInt = #line) throws -> (Model, With)
+```
+
+### `count()`
+
+``` swift
+@inlinable func count() throws -> Int
+```
+
+### `exists()`
+
+``` swift
+@inlinable func exists() throws -> Bool
+```
+
+### `range(_:)`
+
+``` swift
+@inlinable func range(_ range: PartialRangeThrough<Int>) -> Self
+```
+
+### `delete()`
+
+``` swift
+@inlinable func delete() throws
+```
+
+### `with(_:)`
+
+``` swift
+@inlinable func with<Relation>(_ relationKey: KeyPath<Model, Relation>) -> Self where Relation: EagerLoadable, Relation.From == Model
+```
+
+### `sort(_:_:)`
+
+``` swift
+@inlinable func sort<Field>(_ field: KeyPath<Model, Field>, _ direction: DatabaseQuery.Sort.Direction = .ascending) -> Self where Field: QueryableProperty, Field.Model == Model
+```
+
+### `sort(_:_:)`
+
+``` swift
+@inlinable func sort(_ path: FieldKey, _ direction: DatabaseQuery.Sort.Direction = .ascending) -> Self
+```
+
+### `sort(_:_:)`
+
+``` swift
+@inlinable func sort(_ path: [FieldKey], _ direction: DatabaseQuery.Sort.Direction = .ascending) -> Self
+```
+
+### `sort(_:_:_:alias:)`
+
+``` swift
+@inlinable func sort<Joined, Field>(_ joined: Joined.Type, _ field: KeyPath<Joined, Field>, _ direction: DatabaseQuery.Sort.Direction = .ascending, alias: String? = nil) -> Self where Field: QueryableProperty, Field.Model == Joined, Joined: Schema
+```
+
+### `sort(_:_:_:alias:)`
+
+``` swift
+@inlinable func sort<Joined>(_ model: Joined.Type, _ path: FieldKey, _ direction: DatabaseQuery.Sort.Direction = .ascending, alias: String? = nil) -> Self where Joined: Schema
+```
+
+### `sort(_:_:_:alias:)`
+
+``` swift
+@inlinable func sort<Joined>(_ model: Joined.Type, _ path: [FieldKey], _ direction: DatabaseQuery.Sort.Direction = .ascending, alias: String? = nil) -> Self where Joined: Schema
+```
+
+### `sort(_:_:)`
+
+``` swift
+@inlinable func sort(_ field: DatabaseQuery.Field, _ direction: DatabaseQuery.Sort.Direction) -> Self
+```
+
+### `sort(_:)`
+
+``` swift
+@inlinable func sort(_ sort: DatabaseQuery.Sort) -> Self
+```
