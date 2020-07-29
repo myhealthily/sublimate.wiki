@@ -61,3 +61,13 @@ var parameters: Parameters
 #### Returns
 
 Returns the Vapor `Request`’s `Parameters`.
+
+### `headers`
+
+``` swift
+var headers: HTTPHeaders
+```
+
+#### Returns
+
+Returns the Vapor `Request`’s `HTTPHeaders`.
