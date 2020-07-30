@@ -32,6 +32,12 @@ let kernel: QueryBuilder<Model>
 @discardableResult @inlinable func filter(_ filter: ModelValueFilter<Model>) -> Self
 ```
 
+### `filter(_:_:_:)`
+
+``` swift
+@discardableResult @inlinable func filter<Field>(_ field: KeyPath<Model, Field>, _ method: DatabaseQuery.Filter.Method, _ value: Field.Value) -> Self where Field: QueryableProperty, Field.Model == Model
+```
+
 ### `filter(_:_:)`
 
 ``` swift
