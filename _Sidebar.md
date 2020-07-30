@@ -15,6 +15,7 @@
 <summary>Protocols</summary>
 
   - [SublimateMigration](./SublimateMigration)
+  - [SublimateModelMiddleware](./SublimateModelMiddleware)
 
 </details>
 

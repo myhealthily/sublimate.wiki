@@ -15,6 +15,7 @@
 # Protocols
 
   - [SublimateMigration](./SublimateMigration)
+  - [SublimateModelMiddleware](./SublimateModelMiddleware)
 
 # Global Functions
 
