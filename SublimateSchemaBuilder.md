@@ -1,7 +1,7 @@
 # SublimateSchemaBuilder
 
 ``` swift
-public class SublimateSchemaBuilder
+public final class SublimateSchemaBuilder
 ```
 
 ## Properties
@@ -9,7 +9,7 @@ public class SublimateSchemaBuilder
 ### `sb`
 
 ``` swift
-let sb: SchemaBuilder
+let sb:​ SchemaBuilder
 ```
 
 ## Methods
@@ -20,70 +20,70 @@ let sb: SchemaBuilder
 @inlinable public func id() -> Self
 ```
 
-### `field(_:_:_:)`
+### `field(_:​_:​_:​)`
 
 ``` swift
-@inlinable public func field(_ key: FieldKey, _ dataType: DatabaseSchema.DataType, _ constraints: DatabaseSchema.FieldConstraint) -> Self
+@inlinable public func field(_ key:​ FieldKey, _ dataType:​ DatabaseSchema.DataType, _ constraints:​ DatabaseSchema.FieldConstraint) -> Self
 ```
 
-### `field(_:)`
+### `field(_:​)`
 
 ``` swift
-@inlinable public func field(_ field: DatabaseSchema.FieldDefinition) -> Self
+@inlinable public func field(_ field:​ DatabaseSchema.FieldDefinition) -> Self
 ```
 
-### `unique(on:name:)`
+### `unique(on:​name:​)`
 
 ``` swift
-@inlinable public func unique(on fields: FieldKey, name: String? = nil) -> Self
+@inlinable public func unique(on fields:​ FieldKey, name:​ String? = nil) -> Self
 ```
 
-### `constraint(_:)`
+### `constraint(_:​)`
 
 ``` swift
-@inlinable public func constraint(_ constraint: DatabaseSchema.Constraint) -> Self
+@inlinable public func constraint(_ constraint:​ DatabaseSchema.Constraint) -> Self
 ```
 
-### `deleteUnique(on:)`
+### `deleteUnique(on:​)`
 
 ``` swift
-@inlinable public func deleteUnique(on fields: FieldKey) -> Self
+@inlinable public func deleteUnique(on fields:​ FieldKey) -> Self
 ```
 
-### `deleteConstraint(name:)`
+### `deleteConstraint(name:​)`
 
 ``` swift
-@inlinable public func deleteConstraint(name: String) -> Self
+@inlinable public func deleteConstraint(name:​ String) -> Self
 ```
 
-### `foreignKey(_:references:_:onDelete:onUpdate:name:)`
+### `foreignKey(_:​references:​_:​onDelete:​onUpdate:​name:​)`
 
 ``` swift
-@inlinable public func foreignKey(_ field: FieldKey, references foreignSchema: String, _ foreignField: FieldKey, onDelete: DatabaseSchema.ForeignKeyAction = .noAction, onUpdate: DatabaseSchema.ForeignKeyAction = .noAction, name: String? = nil) -> Self
+@inlinable public func foreignKey(_ field:​ FieldKey, references foreignSchema:​ String, _ foreignField:​ FieldKey, onDelete:​ DatabaseSchema.ForeignKeyAction = .noAction, onUpdate:​ DatabaseSchema.ForeignKeyAction = .noAction, name:​ String? = nil) -> Self
 ```
 
-### `updateField(_:_:)`
+### `updateField(_:​_:​)`
 
 ``` swift
-@inlinable public func updateField(_ key: FieldKey, _ dataType: DatabaseSchema.DataType) -> Self
+@inlinable public func updateField(_ key:​ FieldKey, _ dataType:​ DatabaseSchema.DataType) -> Self
 ```
 
-### `updateField(_:)`
+### `updateField(_:​)`
 
 ``` swift
-@inlinable public func updateField(_ field: DatabaseSchema.FieldUpdate) -> Self
+@inlinable public func updateField(_ field:​ DatabaseSchema.FieldUpdate) -> Self
 ```
 
-### `deleteField(_:)`
+### `deleteField(_:​)`
 
 ``` swift
-@inlinable public func deleteField(_ name: FieldKey) -> Self
+@inlinable public func deleteField(_ name:​ FieldKey) -> Self
 ```
 
-### `deleteField(_:)`
+### `deleteField(_:​)`
 
 ``` swift
-@inlinable public func deleteField(_ name: DatabaseSchema.FieldName) -> Self
+@inlinable public func deleteField(_ name:​ DatabaseSchema.FieldName) -> Self
 ```
 
 ### `ignoreExisting()`

@@ -22,6 +22,6 @@
 <details>
 <summary>Global Functions</summary>
 
-  - [sublimate(in:use:)](./sublimate\(in:use:\))
+  - [sublimate(in:​use:​)](./sublimate\(in:​use:​\))
 
 </details>

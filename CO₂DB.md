@@ -11,7 +11,7 @@ public class CO₂DB
 ### `db`
 
 ``` swift
-let db: Database
+let db:​ Database
 ```
 
 #### Returns
@@ -21,7 +21,7 @@ The underlying Fluent `Database` object.
 ### `eventLoop`
 
 ``` swift
-var eventLoop: EventLoop
+var eventLoop:​ EventLoop
 ```
 
 #### Returns
@@ -30,20 +30,20 @@ The underlying NIO `EventLoop` object.
 
 ## Methods
 
-### `schema(_:)`
+### `schema(_:​)`
 
 ``` swift
-func schema(_ schema: String) -> SublimateSchemaBuilder
+func schema(_ schema:​ String) -> SublimateSchemaBuilder
 ```
 
-### `raw(sql:file:line:)`
+### `raw(sql:​file:​line:​)`
 
 ``` swift
-func raw(sql: SQLQueryString, file: String = #file, line: UInt = #line) throws -> SublimateRawBuilder
+func raw(sql:​ SQLQueryString, file:​ String = #file, line:​ UInt = #line) throws -> SublimateRawBuilder
 ```
 
-### `run(sql:)`
+### `run(sql:​)`
 
 ``` swift
-@inlinable func run(sql: SQLQueryString) throws
+@inlinable func run(sql:​ SQLQueryString) throws
 ```

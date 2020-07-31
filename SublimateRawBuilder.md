@@ -11,15 +11,15 @@ public final class SublimateRawBuilder
 ### `kernel`
 
 ``` swift
-let kernel: SQLRawBuilder
+let kernel:​ SQLRawBuilder
 ```
 
 ## Methods
 
-### `first(decoding:)`
+### `first(decoding:​)`
 
 ``` swift
-@inlinable public func first<T: Decodable>(decoding: T.Type) throws -> T?
+@inlinable public func first<T:​ Decodable>(decoding:​ T.Type) throws -> T?
 ```
 
 ### `first()`
@@ -30,10 +30,10 @@ Collects the first raw output and returns it.
 @inlinable public func first() throws -> SQLRow?
 ```
 
-### `all(decoding:)`
+### `all(decoding:​)`
 
 ``` swift
-@inlinable public func all<T: Decodable>(decoding: T.Type) throws -> [T]
+@inlinable public func all<T:​ Decodable>(decoding:​ T.Type) throws -> [T]
 ```
 
 ### `all()`
