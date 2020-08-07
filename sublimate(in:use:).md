@@ -3,7 +3,7 @@
 Creates a sublimate routable for a route that returns `Vapor.Response`
 
 ``` swift
-public func sublimate(in options:​ CO₂DB.RouteOptions? = nil, use closure:​ @escaping (CO₂) throws -> Response) -> (Request) throws -> EventLoopFuture<Response>
+@_disfavoredOverload public func sublimate(in options:​ CO₂DB.RouteOptions? = nil, use closure:​ @escaping (CO₂) throws -> Response) -> (Request) throws -> EventLoopFuture<Response>
 ```
 
 ``` 
@@ -43,7 +43,7 @@ app.routes.get(use:​ route)
 Creates an authenticated sublimate routable for a route that returns `Vapor.Response`
 
 ``` swift
-public func sublimate<User:​ Authenticatable>(in options:​ CO₂DB.RouteOptions? = nil, use closure:​ @escaping (CO₂, User) throws -> Response) -> (Request) throws -> EventLoopFuture<Response>
+@_disfavoredOverload public func sublimate<User:​ Authenticatable>(in options:​ CO₂DB.RouteOptions? = nil, use closure:​ @escaping (CO₂, User) throws -> Response) -> (Request) throws -> EventLoopFuture<Response>
 ```
 
 > 
@@ -57,7 +57,7 @@ public func sublimate<User:​ Authenticatable>(in options:​ CO₂DB.RouteOpti
 Creates a sublimate routable for a route that returns `ResponseEncodable`
 
 ``` swift
-public func sublimate<E:​ ResponseEncodable>(in options:​ CO₂DB.RouteOptions? = nil, use closure:​ @escaping (CO₂) throws -> E) -> (Request) throws -> EventLoopFuture<Response>
+@_disfavoredOverload public func sublimate<E:​ ResponseEncodable>(in options:​ CO₂DB.RouteOptions? = nil, use closure:​ @escaping (CO₂) throws -> E) -> (Request) throws -> EventLoopFuture<Response>
 ```
 
 > 
@@ -71,7 +71,7 @@ public func sublimate<E:​ ResponseEncodable>(in options:​ CO₂DB.RouteOptio
 Creates an authenticated sublimate routable for a route that returns `ResponseEncodable`
 
 ``` swift
-public func sublimate<E:​ ResponseEncodable, User:​ Authenticatable>(in options:​ CO₂DB.RouteOptions? = nil, use closure:​ @escaping (CO₂, User) throws -> E) -> (Request) throws -> EventLoopFuture<Response>
+@_disfavoredOverload public func sublimate<E:​ ResponseEncodable, User:​ Authenticatable>(in options:​ CO₂DB.RouteOptions? = nil, use closure:​ @escaping (CO₂, User) throws -> E) -> (Request) throws -> EventLoopFuture<Response>
 ```
 
 > 

@@ -67,7 +67,7 @@ let kernel:​ QueryBuilder<Model>
 ### `first(or:​file:​line:​)`
 
 ``` swift
-func first(or _:​ CO₂.QueryOptions, file:​ String = #file, line:​ UInt = #line) throws -> Model
+func first(or _:​ CO₂.QueryOptions? = nil, file:​ String = #file, line:​ UInt = #line) throws -> Model
 ```
 
 ### `first(or:​with:​file:​line:​)`
