@@ -30,6 +30,18 @@ Collects the first raw output and returns it.
 @inlinable public func first() throws -> SQLRow?
 ```
 
+### `first(decoding:​)`
+
+``` swift
+@inlinable public func first<Model>(decoding model:​ Model.Type) throws -> Model? where Model:​ FluentKit.Model
+```
+
+### `all(decoding:​)`
+
+``` swift
+@inlinable public func all<Model>(decoding models:​ Model.Type) throws -> [Model] where Model:​ FluentKit.Model
+```
+
 ### `all(decoding:​)`
 
 ``` swift
