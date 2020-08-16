@@ -36,6 +36,26 @@ Collects the first raw output and returns it.
 @inlinable public func first<Model>(decoding model:​ Model.Type) throws -> Model? where Model:​ FluentKit.Model
 ```
 
+### `first(or:​file:​line:​)`
+
+Collects the first raw output and returns it.
+
+``` swift
+@inlinable public func first(or:​ CO₂.QueryOptions, file:​ String = #file, line:​ UInt = #line) throws -> SQLRow
+```
+
+### `first(or:​decoding:​file:​line:​)`
+
+``` swift
+@inlinable public func first<T:​ Decodable>(or:​ CO₂.QueryOptions, decoding model:​ T.Type, file:​ String = #file, line:​ UInt = #line) throws -> T
+```
+
+### `first(or:​decoding:​file:​line:​)`
+
+``` swift
+@inlinable public func first<Model>(or:​ CO₂.QueryOptions, decoding model:​ Model.Type, file:​ String = #file, line:​ UInt = #line) throws -> Model where Model:​ FluentKit.Model
+```
+
 ### `all(decoding:​)`
 
 ``` swift

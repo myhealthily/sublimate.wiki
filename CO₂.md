@@ -71,3 +71,13 @@ var headers:​ HTTPHeaders
 #### Returns
 
 Returns the Vapor `Request`’s `HTTPHeaders`.
+
+### `query`
+
+``` swift
+var query:​ URLQueryContainer
+```
+
+#### Returns
+
+Returns the Vapor `Request`’s `URLQueryContainer`.

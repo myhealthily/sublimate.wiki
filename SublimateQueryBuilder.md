@@ -64,6 +64,18 @@ let kernel:​ QueryBuilder<Model>
 @inlinable func first() throws -> Model?
 ```
 
+### `first(with:​)`
+
+``` swift
+func first<With:​ FluentKit.Model>(with other:​ With.Type) throws -> (Model, With)?
+```
+
+### `first(with:​_:​)`
+
+``` swift
+func first<With:​ FluentKit.Model, And:​ FluentKit.Model>(with:​ With.Type, _ and:​ And.Type) throws -> (Model, With, And)?
+```
+
 ### `first(or:​file:​line:​)`
 
 ``` swift
