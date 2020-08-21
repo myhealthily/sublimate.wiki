@@ -91,3 +91,13 @@ var logger:​ Logger
 #### Returns
 
 Returns the Vapor `Request`’s `Logger`.
+
+### `application`
+
+``` swift
+var application:​ Application
+```
+
+#### Returns
+
+Returns the Vapor `Application`.
