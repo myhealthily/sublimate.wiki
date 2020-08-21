@@ -81,3 +81,13 @@ var query:​ URLQueryContainer
 #### Returns
 
 Returns the Vapor `Request`’s `URLQueryContainer`.
+
+### `logger`
+
+``` swift
+var logger:​ Logger
+```
+
+#### Returns
+
+Returns the Vapor `Request`’s `Logger`.
