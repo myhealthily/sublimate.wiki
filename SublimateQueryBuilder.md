@@ -76,6 +76,12 @@ let kernel: QueryBuilder<Model>
 @inlinable func unique() -> Self
 ```
 
+### `chunk(max:closure:)`
+
+``` swift
+@inlinable func chunk(max: Int, closure: @escaping ([Result<Model, Error>]) -> ()) throws -> Void
+```
+
 ### `first()`
 
 ``` swift
@@ -104,12 +110,6 @@ func first(or _: CO₂.QueryOptions? = nil, file: String = #file, line: UInt = #
 
 ``` swift
 func first<With: FluentKit.Model>(or _: CO₂.QueryOptions, with other: With.Type, file: String = #file, line: UInt = #line) throws -> (Model, With)
-```
-
-### `count()`
-
-``` swift
-@inlinable func count() throws -> Int
 ```
 
 ### `exists()`
@@ -182,4 +182,64 @@ func first<With: FluentKit.Model>(or _: CO₂.QueryOptions, with other: With.Typ
 
 ``` swift
 @inlinable func sort(_ sort: DatabaseQuery.Sort) -> Self
+```
+
+### `count()`
+
+``` swift
+@inlinable func count() throws -> Int
+```
+
+### `count(_:)`
+
+``` swift
+@inlinable func count<Field>(_ key: KeyPath<Model, Field>) throws -> Int where Field: QueryableProperty, Field.Model == Model
+```
+
+### `sum(_:)`
+
+``` swift
+@inlinable func sum<Field>(_ key: KeyPath<Model, Field>) throws -> Field.Value? where Field: QueryableProperty, Field.Model == Model
+```
+
+### `sum(_:)`
+
+``` swift
+@inlinable func sum<Field>(_ key: KeyPath<Model, Field>) throws -> Field.Value where Field: QueryableProperty, Field.Value: OptionalType, Field.Model == Model
+```
+
+### `average(_:)`
+
+``` swift
+@inlinable func average<Field>(_ key: KeyPath<Model, Field>) throws -> Field.Value? where Field: QueryableProperty, Field.Model == Model
+```
+
+### `average(_:)`
+
+``` swift
+@inlinable func average<Field>(_ key: KeyPath<Model, Field>) throws -> Field.Value where Field: QueryableProperty, Field.Value: OptionalType, Field.Model == Model
+```
+
+### `min(_:)`
+
+``` swift
+@inlinable func min<Field>(_ key: KeyPath<Model, Field>) throws -> Field.Value? where Field: QueryableProperty, Field.Model == Model
+```
+
+### `min(_:)`
+
+``` swift
+@inlinable func min<Field>(_ key: KeyPath<Model, Field>) throws -> Field.Value where Field: QueryableProperty, Field.Value: OptionalType, Field.Model == Model
+```
+
+### `max(_:)`
+
+``` swift
+@inlinable func max<Field>(_ key: KeyPath<Model, Field>) throws -> Field.Value? where Field: QueryableProperty, Field.Model == Model
+```
+
+### `max(_:)`
+
+``` swift
+@inlinable func max<Field>(_ key: KeyPath<Model, Field>) throws -> Field.Value where Field: QueryableProperty, Field.Value: OptionalType, Field.Model == Model
 ```
